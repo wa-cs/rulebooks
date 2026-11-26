@@ -31,7 +31,7 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 
 ## 2.3 Roster changes
 2.3.1 A team may change its roster on the event page until the roster lock. The event page shows the date of the roster lock.
-2.3.2 After the roster lock, a team cannot add a player or a sub to its roster. The only exception is an addition approved by an admin panel in exceptional circumstances. A player failing to attend a match or choosing not to play is not an exceptional circumstance. To request an exception, the team's captain must open a ticket naming the player to be added, stating what happened and why the team cannot play without the addition, and attaching any evidence. The player cannot play for the team until the admin panel has approved the request in writing. Any other roster change after the roster lock requires staff approval.
+2.3.2 After the roster lock, a team cannot add a player or a sub to its roster. The only exception is an addition approved by an admin in exceptional circumstances. A player failing to attend a match or choosing not to play is not an exceptional circumstance. To request an exception, the team's captain must open a ticket naming the player to be added, stating what happened and why the team cannot play without the addition, and attaching any evidence. The player cannot play for the team until an admin has approved the request in writing. Any other roster change after the roster lock requires staff approval.
 2.3.3 Only players on a team's roster may play its matches. A team that plays anyone else may be penalised with the loss of a map, the loss of the match or removal from the event.
 2.3.4 A player may play for only one team in an event, unless staff and every team involved agree beforehand.
 [penalties: twoteams]
@@ -131,7 +131,7 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 7.6 The winner of the knife round has 60 seconds to type .stay or .switch. If it does not, both teams remain on their current sides.
 7.7 Once a map is live, every player must remain in the server until the map ends.
 7.8 After each map, both teams ready up again in warmup. Each team must be ready within 10 minutes of the previous map ending.
-7.9 A team may change players between maps. During a map, a sub may enter only for a disconnect under section 9.4.
+7.9 A team may change players between maps, except at a LAN, where section 13.3.5 applies. During a map, a sub may enter only for a disconnect under section 9.4.
 7.10 In the server, each player must use the name on their WACS profile, under Code of conduct section 3.6.
 7.11 During a live map, all chat may be used only for pauses, problems and good games.
 7.12 A team that stops playing a live map without staff approval loses that map, and staff may forfeit the match.
@@ -273,9 +273,10 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 
 ## 13.3 Rosters at the venue
 13.3.1 A team plays its LAN matches with players on its roster. Roster changes at the event follow section 2.3.2.
-13.3.2 If a player cannot play, the team brings in a sub from its roster. If it has no sub at the venue, staff may allow it to play with 4 players. A sub who is not on the team's roster may play only if an admin panel approves the addition under section 2.3.2, which requires exceptional circumstances. A player failing to attend the event or choosing not to play is not an exceptional circumstance. The added sub must be eligible and must not be on another roster in the event.
+13.3.2 If a player cannot play, the team brings in a sub from its roster. If it has no sub at the venue, staff may allow it to play with 4 players. A sub who is not on the team's roster may play only if an admin approves the addition under section 2.3.2, which requires exceptional circumstances. A player failing to attend the event or choosing not to play is not an exceptional circumstance. The added sub must be eligible and must not be on another roster in the event.
 13.3.3 A team with fewer than 4 players at the venue when its match is called is late under section 13.1.4.
 13.3.4 A coach must check in under section 13.1.2. A coach who is not at the venue may not coach the team from any other location.
+13.3.5 At a LAN, the 5 players who start a match must play every map of that match. A team may change a player between maps only in exceptional circumstances and with the approval of an admin at the venue. A tactical change or a player choosing not to play is not an exceptional circumstance. The replacement must be a sub on the team's roster.
 
 ## 13.4 Equipment and setup
 13.4.1 Each player must bring their own mouse, keyboard, headset and mousepad. The event page states what the venue provides, such as computers, monitors and the network.
