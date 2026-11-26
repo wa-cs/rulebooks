@@ -3,7 +3,7 @@ Effective 30 September 2026
 
 These rules apply to everyone who plays in, casts or runs a WACS match, and to every member of the WACS Discord. The PUG rules and the Competition rules apply in addition to them.
 
-To contact staff, open a ticket at [wa-cs.com/support](https://wa-cs.com/support). Staff must not be contacted by direct message.
+To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com). Staff must not be contacted by direct message.
 
 # 1. About these rules
 
@@ -45,7 +45,7 @@ To contact staff, open a ticket at [wa-cs.com/support](https://wa-cs.com/support
 - **Forfeit**: The loss of a map or a match without playing it, or by a ruling.
 - **Protest**: A team's challenge to the result of an event match.
 - **Appeal**: A request to review a ruling or a penalty.
-- **Ticket**: A support ticket opened at wa-cs.com/support.
+- **Ticket**: A support ticket opened at support.wa-cs.com.
 - **Freeze time**: The start of each round, before players can move.
 - **Ghosting**: Obtaining information about a match from outside it while playing in it.
 
