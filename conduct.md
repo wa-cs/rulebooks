@@ -1,5 +1,5 @@
 # Code of conduct
-Effective 30 September 2026
+Effective 6 December 2026
 
 These rules apply to everyone who plays in, casts or runs a WACS match, and to every member of the WACS Discord. The PUG rules and the Competition rules apply in addition to them.
 
@@ -21,6 +21,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 # 2. Definitions
 
 - **Staff**: WACS admins and officials who run matches and make rulings.
+- **Admin**: A member of staff WACS has appointed as an administrator.
 - **Event**: A league, cup, LAN or draft event run by WACS.
 - **Event page**: The event's page on wa-cs.com. It sets the event's format, dates, fee and match settings.
 - **Match**: A contest between two teams played through WACS, in a PUG or an event. An event match may be played over several maps.
@@ -99,18 +100,20 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 5.2.5 Staff may delete messages and time members out in the Discord without a report.
 
 ## 5.3 Towards staff
-5.3.1 Staff instructions must be followed during a match.
+5.3.1 Staff instructions must be followed during a match and, at a LAN, for as long as the person is at the venue.
 5.3.2 A person must not mislead staff. Misleading staff includes giving false information in a ticket, a report or an appeal, and submitting edited or fabricated evidence.
+[penalties: odt_1a59c3f3-07dc-4fdd-bbb7-c56b48075323]
 5.3.3 A person who disagrees with a ruling must appeal it under section 9.2, and must not dispute it in public channels.
 5.3.4 A ruling or a report may be discussed with staff only in a ticket, not in direct messages.
 5.3.5 Abuse of staff is penalised under section 5.1, as abuse of any other person is.
 
 ## 5.4 Spectators, casters and staff
-5.4.1 These rules also apply to spectators and casters. Staff may remove anyone who breaches them from a server, a channel or a broadcast.
+5.4.1 These rules also apply to spectators, casters and staff. Staff may remove anyone who breaches them from a server, a channel or a broadcast.
 5.4.2 A member of staff does not rule on a match in which their own team plays. Another member of staff makes the ruling.
 5.4.3 Staff keep reports, evidence and the names of the people who submit them confidential.
 5.4.4 Staff must not use their access to benefit their own team or themselves, or to view an opponent's private information.
 5.4.5 Casters must remain impartial between the teams on a broadcast.
+5.4.6 A member of staff who is named in a report, or who issued the penalty a report concerns, does not handle that report. Another member of staff does.
 
 # 6. Fair play
 
@@ -148,8 +151,11 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 6.3.3 Snap-tap and other SOCD features, which choose between opposing movement keys for the player, are prohibited. Rapid trigger and adjustable actuation are permitted.
 6.3.4 Graphics driver settings such as colour, vibrance, brightness and scaling are permitted.
 6.3.5 Overlays that show anything about the match beyond what the game shows are prohibited. Voice and chat overlays are permitted.
-6.3.6 A prohibited input, config or file is penalised as an exploit under section 6.2.1.
+6.3.6 A prohibited input, config or file is penalised as an exploit under section 6.2.1, except as section 6.3.8 and section 6.3.9 provide.
 6.3.7 Buy binds, toggles and binds that change a setting are permitted if each key press performs at most one movement or attack action.
+6.3.8 In every PUG and event match, online or at a LAN, the game and the match server detect Snap-tap and other SOCD features and remove a player who uses one from the server. A removal is not a penalty and does not count as an offence. The player may rejoin once the feature is turned off.
+6.3.9 A player must not use a SOCD feature again after being removed for it, and must not try to avoid or defeat the detection. In an event, staff may also award the map or the match to the other team under section 8.5.
+[penalties: odt_9924624a-efc9-42cc-b959-a868e4d84d92]
 
 ## 6.4 Outside information
 6.4.1 Ghosting and stream sniping are prohibited. Both mean obtaining information about a match from a stream, a spectator or anyone outside the match while playing in it.
@@ -176,7 +182,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 7.1 Every WACS map is recorded as a GOTV demo. Staff use GOTV demos to rule on reports, protests and appeals.
 7.2 GOTV demos are retained for at least 90 days.
 7.3 Staff may also rely on clips, screenshots, chat logs, voice recordings and any other material they consider reliable.
-7.4 Staff may require a player to provide their POV demo or a screenshot of their game settings. At a LAN, staff may also inspect a player's computer and peripherals.
+7.4 Staff may require a player to provide their POV demo, a screenshot of their game settings, or any document the player relies on in a ticket. At a LAN, staff may also inspect a player's computer and peripherals.
 7.5 Material requested by staff must be provided within 24 hours. A refusal, or a failure to provide it in time without good reason, counts against the player, and staff rule on the evidence they hold.
 7.6 Clips, demos and screenshots must be submitted unedited, with their source stated.
 7.7 Staff keep evidence confidential, and disclose only what is necessary to explain a ruling.
@@ -191,6 +197,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 8.6 A person banned from events may not play, coach or captain in one until the ban ends.
 8.7 An offence counts towards a person's next penalty for the period shown with its penalty steps, across seasons and events.
 8.8 One incident may breach more than one rule. Staff may penalise each breach.
+8.9 A penalty notice states the rule breached, the facts staff relied on and the length of the penalty.
 
 # 9. Reports and appeals
 
@@ -203,7 +210,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 9.1.6 Staff inform the reporter when a report has been dealt with, but do not have to say what penalty was given.
 
 ## 9.2 Appeals
-9.2.1 To appeal a ruling or a penalty, a person must open a ticket within 72 hours.
+9.2.1 To appeal a ruling or a penalty, a person must open a ticket within 72 hours of being notified of it.
 9.2.2 The appeal must state why the ruling is wrong or excessive, and include any material staff did not previously have.
 9.2.3 A member of staff who was not involved in the ruling reviews it. That decision is final.
 9.2.4 A penalty remains in force while it is under appeal.

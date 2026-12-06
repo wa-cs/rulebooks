@@ -1,5 +1,5 @@
 # Competition rules
-Effective 30 September 2026
+Effective 6 December 2026
 
 These rules govern WACS leagues, cups, LANs and draft events. They apply in addition to the Code of conduct.
 
@@ -136,6 +136,9 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 7.11 During a live map, all chat may be used only for pauses, problems and good games.
 7.12 A team that stops playing a live map without staff approval loses that map, and staff may forfeit the match.
 7.13 Teams may not agree between themselves to skip, replay or shorten a map. Only staff may do so.
+7.14 Delaying a match is prohibited. Delaying a match is failing, without good reason, to be ready for a veto, a map or the restart of play at the time these rules or staff require.
+[penalties: odt_779a145b-145e-443e-b23d-2e755f8d27da]
+7.15 Staff may penalise the person responsible for a delay as well as the team, and may count repeated short delays together.
 
 # 8. Veto
 
@@ -150,6 +153,7 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 8.9 A ban or pick cannot be reversed, even if it was made in error.
 8.10 If the veto page fails, staff run the veto in the Discord in the same order.
 8.11 The map pool remains the same for the whole event. If a game update changes or removes a map, staff announce how the event proceeds.
+8.12 Where the event page sets no time limit, staff may set one for a veto that is being delayed, after telling both captains. Section 8.7 then applies.
 
 # 9. Technical rules
 
@@ -261,9 +265,13 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 13.1.5 Between maps, a team must return to its computers within 10 minutes unless the schedule allows a longer break.
 13.1.6 A team delayed on its way to the venue must inform staff immediately. Staff may move a match for a delay outside the team's control, but do not have to.
 13.1.7 A team that has not checked in by the check-in time may lose its place to a reserve team.
-13.1.8 Each player must remain at the venue, or reachable by staff by phone, until their team is eliminated from the event or has finished for the day.
+13.1.8 Each player and coach must remain at the venue until their team is eliminated from the event or has finished for the day, except as section 13.1.13 allows. A person who is away must be reachable by staff by phone.
 13.1.9 Staff may change the day's schedule. Changes are announced at the venue and in the Discord.
 13.1.10 Each team receives at least 15 minutes between the end of one match and the start of its next.
+13.1.11 At a LAN, each team's captain or coach must ready up for the veto within 5 minutes of the match being called. Each ban or pick must be made within 60 seconds unless the event page sets another limit. If the captain or coach has not readied up in time, or a limit expires, staff make that team's choice at random.
+13.1.12 A team that is not ready within the time in section 7.2, section 7.8 or section 13.1.5 is late under section 13.1.4, counted from the end of that time.
+13.1.13 A player or coach may leave the venue only during a break in the schedule or where it is necessary, such as for a medical need, an emergency or medication under section 13.7.13. The person must tell an admin before leaving and must be back before the team's next match is called. Once a team's match has been called or its veto has opened, its players and coach must not leave the playing area without an admin's approval, except for a short bathroom break that does not hold up the veto or the match. A team is late under section 13.1.4 whatever the reason for an absence.
+13.1.14 Staff record each delay a team causes at a LAN and warn the team's captain at the first. A team whose delays at one LAN total 30 minutes loses a map, which is the match in a Bo1. A team whose delays total 45 minutes forfeits its current or next match.
 
 ## 13.2 Identity
 13.2.1 Every player must bring photo ID. Staff may verify that each player is the person who holds the account they play on.
@@ -290,6 +298,7 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 13.4.9 Venue computers may run anti-cheat or monitoring software chosen by staff. Disabling or circumventing it is cheating under Code of conduct section 6.1.1.
 13.4.10 Venue computers may be used only for a player's matches and setup.
 13.4.11 Each player is responsible for their own equipment. WACS is not responsible for anything lost, stolen or damaged at the venue.
+13.4.12 A person must not use or touch another player's computer, peripherals or account without staff approval.
 
 ## 13.5 Problems at the venue
 13.5.1 If a venue computer, a monitor or the network fails during a map, the team must call a technical pause. Staff treat the failure as a server problem under section 9.5.
@@ -315,9 +324,17 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 13.7.5 Staff may remove any person from the venue for behaviour that breaches Code of conduct section 5. A player who damages venue equipment is liable for the damage.
 13.7.6 WACS may photograph and film players at the venue and publish the material under Code of conduct section 10.1.
 13.7.7 Only the players in the current match, their coaches and staff may be in the player area.
-13.7.8 Staff may prevent a player who is intoxicated or affected by drugs from playing.
+13.7.8 A person must not play in, coach or attend a LAN while intoxicated by alcohol or an illegal drug. Staff decide whether a person is intoxicated from how the person behaves, not from what the person is known or believed to have taken. Staff may prevent that person from playing and may remove them from the venue.
 13.7.9 Players must not taunt opponents at their computers.
 13.7.10 The event page may set a dress code, such as team shirts.
+13.7.11 A person must not possess, use, buy or supply an illegal drug at the venue or on its grounds, including its car parks. An illegal drug is a drug that is unlawful to possess in Western Australia, or a prescription medicine that was not prescribed to the person holding it.
+13.7.12 Within the venue's rules, a person may possess and take medication prescribed to them, including medicinal cannabis. Doing so, or being affected by that medication, is not a breach of these rules and is not a reason to stop the person playing. Staff may act on that person's conduct only where it disrupts the event or puts someone at risk, as they would for any other person.
+13.7.13 Medication that is smoked or vaped may be used only where the venue permits smoking or vaping. Where the venue does not permit a medication on its grounds, it must be taken off the grounds. A player who needs to leave the playing area or the grounds to take medication must tell staff, who arrange a break for it. That break does not count as lateness or as a delay.
+13.7.14 A player may tell staff about their medication in a ticket before the event so that arrangements are made in advance. Staff ask to see a prescription only where a breach of section 13.7.11 is alleged. The prescription is shown to one member of staff, is kept confidential under Code of conduct section 7.7, and no copy is kept after the matter is decided.
+13.7.15 A person must not give a prescription medicine to another person at the venue.
+13.7.16 A breach of section 13.7.8, section 13.7.11 or section 13.7.15 may be penalised with removal from the venue, the loss of a map or the match under Code of conduct section 8.5, and an event ban.
+[penalties: odt_3501f8bd-df96-448b-af54-dc10d5e41558]
+13.7.17 Where the venue's rules are stricter than these rules, the venue's rules apply. A person the venue has banned or removed may not attend, play or coach at that venue, and staff cannot override the venue's decision. The person's team plays without them under section 13.3.
 
 ## 13.8 Protests and rulings
 13.8.1 At a LAN, a protest must be raised with staff before the next map starts. After a team's last map, it must be raised within 15 minutes.
