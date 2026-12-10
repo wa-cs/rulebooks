@@ -1,5 +1,5 @@
 # Code of conduct
-Effective 6 December 2026
+Effective 10 December 2026
 
 These rules apply to everyone who plays in, casts or runs a WACS match, and to every member of the WACS Discord. The PUG rules and the Competition rules apply in addition to them.
 
@@ -106,6 +106,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 5.3.3 A person who disagrees with a ruling must appeal it under section 9.2, and must not dispute it in public channels.
 5.3.4 A ruling or a report may be discussed with staff only in a ticket, not in direct messages.
 5.3.5 Abuse of staff is penalised under section 5.1, as abuse of any other person is.
+5.3.6 A person must not retaliate against a member of staff, or against a person who made a report, for a ruling, a penalty or a report. Retaliation includes filing a report, ticket or complaint, or contacting a venue, sponsor or partner, in order to pressure staff or to offset a penalty. Retaliation is penalised under section 8.
 
 ## 5.4 Spectators, casters and staff
 5.4.1 These rules also apply to spectators, casters and staff. Staff may remove anyone who breaches them from a server, a channel or a broadcast.
@@ -156,6 +157,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 6.3.8 In every PUG and event match, online or at a LAN, the game and the match server detect Snap-tap and other SOCD features and remove a player who uses one from the server. A removal is not a penalty and does not count as an offence. The player may rejoin once the feature is turned off.
 6.3.9 A player must not use a SOCD feature again after being removed for it, and must not try to avoid or defeat the detection. In an event, staff may also award the map or the match to the other team under section 8.5.
 [penalties: odt_9924624a-efc9-42cc-b959-a868e4d84d92]
+6.3.10 A report that a player used a SOCD feature is not evidence of it. Staff penalise SOCD use only on the match server's detection records or on what staff find when they inspect the player's computer or peripherals under section 7.4. Staff may use a report to decide whether to inspect, and a photograph or screenshot of another person's settings is not accepted.
 
 ## 6.4 Outside information
 6.4.1 Ghosting and stream sniping are prohibited. Both mean obtaining information about a match from a stream, a spectator or anyone outside the match while playing in it.
@@ -186,6 +188,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 7.5 Material requested by staff must be provided within 24 hours. A refusal, or a failure to provide it in time without good reason, counts against the player, and staff rule on the evidence they hold.
 7.6 Clips, demos and screenshots must be submitted unedited, with their source stated.
 7.7 Staff keep evidence confidential, and disclose only what is necessary to explain a ruling.
+7.8 Evidence obtained by using or touching another person's computer, peripherals or account without staff approval is not accepted, and the person who obtained it may be penalised under section 8.
 
 # 8. Penalties
 
@@ -208,6 +211,7 @@ To contact staff, open a ticket at [support.wa-cs.com](https://support.wa-cs.com
 9.1.4 A protest against the result of an event match is made under Competition rules section 10.
 9.1.5 Reporting in bad faith, or submitting the same report repeatedly, is misleading staff under section 5.3.2.
 9.1.6 Staff inform the reporter when a report has been dealt with, but do not have to say what penalty was given.
+9.1.7 A report must not be made to influence or offset a penalty or ruling against the reporter or their team. Staff may dismiss such a report without investigating it, and it is reporting in bad faith under section 9.1.5.
 
 ## 9.2 Appeals
 9.2.1 To appeal a ruling or a penalty, a person must open a ticket within 72 hours of being notified of it.

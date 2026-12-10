@@ -1,5 +1,5 @@
 # Competition rules
-Effective 6 December 2026
+Effective 10 December 2026
 
 These rules govern WACS leagues, cups, LANs and draft events. They apply in addition to the Code of conduct.
 
@@ -299,6 +299,7 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 13.4.10 Venue computers may be used only for a player's matches and setup.
 13.4.11 Each player is responsible for their own equipment. WACS is not responsible for anything lost, stolen or damaged at the venue.
 13.4.12 A person must not use or touch another player's computer, peripherals or account without staff approval.
+13.4.13 A breach of section 13.4.12 may be penalised with removal from the venue, the loss of a map or the match under Code of conduct section 8.5, and an event ban. Evidence obtained in breach of it is not accepted under Code of conduct section 7.8.
 
 ## 13.5 Problems at the venue
 13.5.1 If a venue computer, a monitor or the network fails during a map, the team must call a technical pause. Staff treat the failure as a server problem under section 9.5.
@@ -306,6 +307,7 @@ These rules govern WACS leagues, cups, LANs and draft events. They apply in addi
 13.5.3 Staff may move a team to another computer or station between maps.
 13.5.4 Technical pauses are always permitted at a LAN, regardless of what the event page states for online matches.
 13.5.5 A team has up to 10 minutes to replace a failed peripheral. After that, it plays on.
+13.5.6 A person who sees a breach of these rules at a LAN must tell an admin at the venue at the time. A report about a breach that the reporter saw and did not raise at the time may be dismissed.
 
 ## 13.6 Communication
 13.6.1 Each player must use their headset for team voice during a live map. Only the team, and its coach under section 9.7, may be on team voice.
